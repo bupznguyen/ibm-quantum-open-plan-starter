@@ -1,0 +1,241 @@
+{
+  "timestamp_utc": "2026-12-28T17:01:35.066008+00:00",
+  "executed_from": "AWS EC2 ap-southeast-1 (Singapore)",
+  "backend": {
+    "name": "ibm_kingston",
+    "num_qubits": 156,
+    "all_operational": [
+      "ibm_fez",
+      "ibm_kingston"
+    ]
+  },
+  "job_id": "dcp9bpu3bgfs73e163u0",
+  "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.53.0,qiskit-2.6.3*",
+    "timestamps": {
+      "created": "2026-12-28T17:01:27.308305Z",
+      "finished": "2026-12-28T17:01:33.469219Z",
+      "running": "2026-12-28T17:01:28.795482Z"
+    },
+    "usage": {
+      "qpu_charge_time_seconds": 4,
+      "value": 0.052985,
+      "unit": "resource_units",
+      "status": "pending",
+      "details": [
+        {
+          "value": 0.052985,
+          "unit": "resource_units",
+          "metric": {
+            "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+            "value": 4
+          }
+        }
+      ]
+    },
+    "circuits_execution_time_ns": 1071014912
+  },
+  "usage_before": {
+    "instance_id": "crn:v1:bluemix:public:quantum-computing:us-east:a/ba26e808079442dbbc61663d29b59c96:8c193bcf-7bb1-4921-81cd-1f3d2ba18232::",
+    "plan_id": "850b21a7-71de-4e53-9441-1abdd202f35d",
+    "usage_consumed_seconds": 0,
+    "usage_consumed_ru": 0,
+    "usage_period": {
+      "start_time": "2026-11-30T17:01:21.875Z",
+      "end_time": "2026-12-28T17:01:21.875Z"
+    },
+    "usage_limit_seconds": 600,
+    "usage_limit_ru": 10,
+    "usage_limit_reached": false,
+    "usage_remaining_seconds": 600,
+    "usage_remaining_ru": 10
+  },
+  "usage_after": {
+    "instance_id": "crn:v1:bluemix:public:quantum-computing:us-east:a/ba26e808079442dbbc61663d29b59c96:8c193bcf-7bb1-4921-81cd-1f3d2ba18232::",
+    "plan_id": "850b21a7-71de-4e53-9441-1abdd202f35d",
+    "usage_consumed_seconds": 4,
+    "usage_consumed_ru": 0.052985,
+    "usage_period": {
+      "start_time": "2026-11-30T17:01:34.891Z",
+      "end_time": "2026-12-28T17:01:34.891Z"
+    },
+    "usage_limit_seconds": 600,
+    "usage_limit_ru": 10,
+    "usage_limit_reached": false,
+    "usage_remaining_seconds": 596,
+    "usage_remaining_ru": 9.947015
+  },
+  "transpile": [
+    {
+      "name": "bell_2q",
+      "qubits": 2,
+      "isa_depth": 7,
+      "two_qubit_gates": 1,
+      "ops": {
+        "rz": 5,
+        "sx": 3,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      }
+    },
+    {
+      "name": "ghz_5q",
+      "qubits": 5,
+      "isa_depth": 16,
+      "two_qubit_gates": 4,
+      "ops": {
+        "rz": 14,
+        "sx": 9,
+        "measure": 5,
+        "cz": 4,
+        "barrier": 1
+      }
+    },
+    {
+      "name": "ghz_10q",
+      "qubits": 10,
+      "isa_depth": 31,
+      "two_qubit_gates": 9,
+      "ops": {
+        "rz": 29,
+        "sx": 19,
+        "measure": 10,
+        "cz": 9,
+        "barrier": 1
+      }
+    },
+    {
+      "name": "qrng_16q",
+      "qubits": 16,
+      "isa_depth": 4,
+      "two_qubit_gates": 0,
+      "ops": {
+        "rz": 32,
+        "sx": 16,
+        "measure": 16,
+        "barrier": 1
+      }
+    }
+  ],
+  "experiments": {
+    "bell_2q": {
+      "shots": 1024,
+      "ideal_hits": 1015,
+      "fidelity": 0.991211,
+      "counts": {
+        "00": 492,
+        "01": 4,
+        "10": 5,
+        "11": 523
+      }
+    },
+    "ghz_5q": {
+      "shots": 1024,
+      "ideal_hits": 944,
+      "fidelity": 0.921875,
+      "unique_bitstrings": 16,
+      "top_counts": [
+        [
+          "00000",
+          488
+        ],
+        [
+          "11111",
+          456
+        ],
+        [
+          "11110",
+          16
+        ],
+        [
+          "01111",
+          14
+        ],
+        [
+          "00001",
+          7
+        ],
+        [
+          "10000",
+          6
+        ],
+        [
+          "00111",
+          5
+        ],
+        [
+          "11101",
+          5
+        ],
+        [
+          "00011",
+          5
+        ],
+        [
+          "00010",
+          5
+        ]
+      ]
+    },
+    "ghz_10q": {
+      "shots": 1024,
+      "ideal_hits": 760,
+      "fidelity": 0.742188,
+      "unique_bitstrings": 58,
+      "top_counts": [
+        [
+          "0000000000",
+          411
+        ],
+        [
+          "1111111111",
+          349
+        ],
+        [
+          "1111100000",
+          40
+        ],
+        [
+          "0000100000",
+          29
+        ],
+        [
+          "0000011111",
+          28
+        ],
+        [
+          "1101111111",
+          22
+        ],
+        [
+          "1111111110",
+          20
+        ],
+        [
+          "1111111011",
+          10
+        ],
+        [
+          "1111101111",
+          10
+        ],
+        [
+          "1000000000",
+          7
+        ]
+      ]
+    },
+    "qrng_16q": {
+      "shots": 1024,
+      "total_bits": 16384,
+      "zeros": 8316,
+      "ones": 8068,
+      "ones_ratio": 0.492432,
+      "shannon_entropy_per_bit": 0.999835,
+      "raw_preview_128b": "00111100011100010111011110111101001010000100001000011000001010000000001100111000110100110111101101100110001001111011101111010101",
+      "sha256_whitened_hex": "317e51c6a4f58b73825097933d06f0eb83970fbcb1e11848d37fe8b459055d5f"
+    }
+  }
+}
